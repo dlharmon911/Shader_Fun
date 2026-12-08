@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_WIDGET_H_
-#define _GUARD_BLAZE_WIDGET_H_
+#ifndef _HEADER_GUARD_BLAZE_WIDGET_H_
+#define _HEADER_GUARD_BLAZE_WIDGET_H_
 
 #include "blaze/blz_common.h"
 #include "blaze/blz_shapes.h"
@@ -42,5 +42,5 @@ void blz_widget_default_update(blz_widget_t* widget, void* data);
 void blz_widget_default_render(const blz_widget_t* widget, const void* data);
 bool blz_widget_default_on_event(blz_widget_t* widget, ALLEGRO_EVENT event, void* event_data);
 
-#endif // !_GUARD_BLAZE_WIDGET_H_
+#endif // !_HEADER_GUARD_BLAZE_WIDGET_H_
 

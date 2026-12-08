@@ -1,5 +1,5 @@
-#ifndef _GUARD_SHADER_FUN_WIDGET_UNIFORMS_H_
-#define _GUARD_SHADER_FUN_WIDGET_UNIFORMS_H_
+#ifndef _HEADER_GUARD_SHADER_FUN_WIDGET_UNIFORMS_H_
+#define _HEADER_GUARD_SHADER_FUN_WIDGET_UNIFORMS_H_
 
 #include "blaze.h"
 #include "sf_uniform.h"
@@ -13,5 +13,5 @@ struct sf_widget_uniform_data_tag_t
 
 const blz_widget_vtable_t* sf_widget_uniforms_get_vtable(void);
 
-#endif // !_GUARD_SHADER_FUN_WIDGET_UNIFORMS_H_
+#endif // !_HEADER_GUARD_SHADER_FUN_WIDGET_UNIFORMS_H_
 

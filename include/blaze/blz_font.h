@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_FONT_H_
-#define _GUARD_BLAZE_FONT_H_
+#ifndef _HEADER_GUARD_BLAZE_FONT_H_
+#define _HEADER_GUARD_BLAZE_FONT_H_
 
 #include "blaze/blz_common.h"
 
@@ -27,4 +27,4 @@ void blz_font_cache_unload(blz_font_cache_t* cache);
 void blz_font_increment_size(blz_font_cache_t* cache, int32_t id);
 void blz_font_decrement_size(blz_font_cache_t* cache, int32_t id);
 
-#endif // !_GUARD_BLAZE_FONT_H_
+#endif // !_HEADER_GUARD_BLAZE_FONT_H_

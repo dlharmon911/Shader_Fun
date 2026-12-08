@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_TEXT_H_
-#define _GUARD_BLAZE_TEXT_H_
+#ifndef _HEADER_GUARD_BLAZE_TEXT_H_
+#define _HEADER_GUARD_BLAZE_TEXT_H_
 
 #include "blaze/blz_common.h"
 #include "blaze/blz_stringview.h"
@@ -163,5 +163,5 @@ bool blz_text_undo_pushback(blz_text_undo_t* undo, int32_t type, const blz_text_
 bool blz_text_undo_popback(blz_text_undo_t* undo);
 bool blz_text_undo_pop_to_current(blz_text_undo_t* undo);
 
-#endif // !_GUARD_BLAZE_TEXT_H_
+#endif // !_HEADER_GUARD_BLAZE_TEXT_H_
 

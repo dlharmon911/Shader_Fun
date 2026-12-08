@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_LOG_H__
-#define _GUARD_BLAZE_LOG_H__
+#ifndef _HEADER_GUARD_BLAZE_LOG_H__
+#define _HEADER_GUARD_BLAZE_LOG_H__
 
 #include <stdbool.h>
 #include <stdint.h>
@@ -44,5 +44,5 @@ void blz_log_level(int32_t level, const char* filename, int32_t line_number, con
 
 
 
-#endif // !_GUARD_BLAZE_LOG_H__
+#endif // !_HEADER_GUARD_BLAZE_LOG_H__
 

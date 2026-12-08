@@ -1,5 +1,5 @@
-#ifndef _GUARD_SHADER_FUN_DIALOG_DATA_H_
-#define _GUARD_SHADER_FUN_DIALOG_DATA_H_
+#ifndef _HEADER_GUARD_SHADER_FUN_DIALOG_DATA_H_
+#define _HEADER_GUARD_SHADER_FUN_DIALOG_DATA_H_
 
 #include "blaze.h"
 #include "sf_uniform.h"
@@ -65,5 +65,5 @@ struct sf_dialog_data_tag_t
 
 void sf_dialog_data_set_window_title(sf_dialog_data_t* data);
 
-#endif // !_GUARD_SHADER_FUN_DIALOG_DATA_H_
+#endif // !_HEADER_GUARD_SHADER_FUN_DIALOG_DATA_H_
 

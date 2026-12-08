@@ -1,5 +1,5 @@
-#ifndef _GUARD_SHADER_FUN_WIDGET_CONSOLE_H_
-#define _GUARD_SHADER_FUN_WIDGET_CONSOLE_H_
+#ifndef _HEADER_GUARD_SHADER_FUN_WIDGET_CONSOLE_H_
+#define _HEADER_GUARD_SHADER_FUN_WIDGET_CONSOLE_H_
 
 #include "blaze.h"
 
@@ -14,5 +14,5 @@ struct sf_widget_console_data_tag_t
 const blz_widget_vtable_t* sf_widget_console_get_vtable(void);
 
 
-#endif // !_GUARD_SHADER_FUN_WIDGET_CONSOLE_H_
+#endif // !_HEADER_GUARD_SHADER_FUN_WIDGET_CONSOLE_H_
 

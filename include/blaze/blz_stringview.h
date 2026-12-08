@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_STRINGVIEW_H_
-#define _GUARD_BLAZE_STRINGVIEW_H_
+#ifndef _HEADER_GUARD_BLAZE_STRINGVIEW_H_
+#define _HEADER_GUARD_BLAZE_STRINGVIEW_H_
 
 #include "blaze/blz_common.h"
 
@@ -20,5 +20,5 @@ int32_t blz_stringview_compare(blz_stringview_t str1, blz_stringview_t str2);
 bool blz_stringview_iequals(blz_stringview_t str1, blz_stringview_t str2);
 int32_t blz_stringview_icompare(blz_stringview_t str1, blz_stringview_t str2);
 
-#endif // !_GUARD_BLAZE_STRINGVIEW_H_
+#endif // !_HEADER_GUARD_BLAZE_STRINGVIEW_H_
 

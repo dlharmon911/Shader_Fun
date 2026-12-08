@@ -1,0 +1,111 @@
+// Crystalline Holiday Snowflake Kaleidoscope for Shadertoy
+// Paste directly into the Image tab and click Play (Alt + Enter)
+
+// 2D rotation matrix
+mat2 rot(float a) {
+    float s = sin(a), c = cos(a);
+    return mat2(c, -s, s, c);
+}
+
+// Festive palette blending icy cyan, emerald green, crimson, and warm gold
+vec3 holidayPalette(float t) {
+    vec3 ice     = vec3(0.45, 0.82, 1.00);
+    vec3 emerald = vec3(0.08, 0.72, 0.38);
+    vec3 crimson = vec3(0.95, 0.14, 0.22);
+    vec3 gold    = vec3(1.00, 0.80, 0.30);
+    
+    float phase = fract(t);
+    if (phase < 0.25) return mix(ice, emerald, phase * 4.0);
+    if (phase < 0.50) return mix(emerald, crimson, (phase - 0.25) * 4.0);
+    if (phase < 0.75) return mix(crimson, gold, (phase - 0.50) * 4.0);
+    return mix(gold, ice, (phase - 0.75) * 4.0);
+}
+
+// Signed distance to a 6-pointed star / snowflake core
+float sdHexStar(vec2 p, float r) {
+    const vec3 k = vec3(-0.866025404, 0.5, 0.577350269);
+    p = abs(p);
+    p -= 2.0 * min(dot(k.xy, p), 0.0) * k.xy;
+    p -= 2.0 * min(dot(k.yx, p), 0.0) * k.yx;
+    p -= vec2(clamp(p.x, r * k.z, r * 1.7320508), r);
+    return length(p) * sign(p.y);
+}
+
+void mainImage(out vec4 fragColor, in vec2 fragCoord) {
+    // Normalized centered coordinates
+    vec2 uv = (fragCoord * 2.0 - u_resolution.xy) / u_resolution.y;
+    vec2 uv0 = uv;
+    float r0 = length(uv0);
+    
+    // Deep midnight-winter background gradient
+    vec3 bg = mix(vec3(0.03, 0.06, 0.12), vec3(0.01, 0.01, 0.03), r0);
+    vec3 finalColor = bg;
+    
+    // Gentle rotation
+    uv *= rot(u_time * 0.1);
+    
+    // --- 6-Fold Snowflake Symmetry ---
+    float segments = 6.0;
+    float angle = atan(uv.y, uv.x);
+    float radius = length(uv);
+    float sector = 6.2831853 / segments;
+    
+    // Mirror each 60-degree wedge to form crystalline branches
+    angle = mod(angle, sector);
+    angle = abs(angle - sector * 0.5);
+    uv = vec2(cos(angle), sin(angle)) * radius;
+    
+    // --- Recursive Snowflake & Ornament Filigree ---
+    for (float i = 0.0; i < 4.0; i++) {
+        // Space folding tuned to create dendritic ice branches
+        uv = fract(uv * 1.55) - 0.5;
+        uv *= rot(sin(u_time * 0.35 + i) * 0.4);
+        
+        // Blend crystalline hex-star geometry with circular bauble rings
+        float star = abs(sdHexStar(uv, 0.22));
+        float ring = abs(length(uv) - 0.28);
+        float d = mix(star, ring, 0.5 + 0.5 * sin(u_time * 0.6 + i));
+        
+        // Attenuate slightly toward edges for depth
+        d *= exp(-r0 * 0.65);
+        
+        // Ripple wave radiating from center
+        d = abs(sin(d * 10.0 - u_time * 1.4) / 10.0);
+        
+        // Sharp glowing filigree lines
+        float glow = pow(0.009 / max(d, 0.0015), 1.25);
+        
+        // Cycle through festive colors
+        vec3 col = holidayPalette(r0 * 0.45 + i * 0.22 - u_time * 0.08);
+        
+        // Add crisp frosty white highlights along the innermost branches
+        col = mix(col, vec3(0.95, 0.98, 1.0), smoothstep(0.6, 1.8, glow) * 0.45);
+        
+        finalColor += col * glow * 0.65;
+    }
+    
+    // --- Warm Golden Fairy-Light Bokeh Sparkles ---
+    for (float j = 0.0; j < 18.0; j++) {
+        float seed = j * 13.37;
+        vec2 pos = vec2(
+            sin(seed + u_time * (0.2 + 0.03 * j)),
+            cos(seed * 1.7 + u_time * (0.18 + 0.02 * j))
+        ) * (0.25 + 0.65 * fract(sin(seed) * 43758.5453));
+        
+        // Mirror sparkles symmetrically across 6 axes too
+        float a = atan(uv0.y, uv0.x) + u_time * 0.1;
+        a = abs(mod(a, sector) - sector * 0.5);
+        vec2 symUV = vec2(cos(a), sin(a)) * r0;
+        
+        float dist = length(symUV - pos);
+        float twinkle = 0.5 + 0.5 * sin(u_time * 3.0 + seed);
+        float sparkle = (0.0018 * twinkle) / (dist * dist + 0.0008);
+        finalColor += vec3(1.0, 0.85, 0.45) * sparkle * 0.35;
+    }
+    
+    // Soft vignette and tone-mapping to prevent blown-out whites
+    finalColor *= 1.15 - 0.3 * r0;
+    finalColor = finalColor / (1.0 + finalColor * 0.35);
+    
+    fragColor = vec4(finalColor, 1.0);
+}

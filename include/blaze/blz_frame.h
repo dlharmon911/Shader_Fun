@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_FRAME_H
-#define _GUARD_BLAZE_FRAME_H
+#ifndef _HEADER_GUARD_BLAZE_FRAME_H
+#define _HEADER_GUARD_BLAZE_FRAME_H
 
 #include "blaze/blz_common.h"
 #include "blaze/blz_shapes.h"
@@ -76,4 +76,4 @@ void blz_draw_filled_rectangle(blz_rectangle_t rect, uint32_t color);
 void blz_draw_box(blz_box_t box, uint32_t color, float thickness);
 void blz_draw_filled_box(blz_box_t box, uint32_t color);
 
-#endif // !_GUARD_BLAZE_FRAME_H
+#endif // !_HEADER_GUARD_BLAZE_FRAME_H

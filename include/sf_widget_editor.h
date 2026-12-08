@@ -1,5 +1,5 @@
-#ifndef _GUARD_SHADER_FUN_WIDGET_EDITOR_H_
-#define _GUARD_SHADER_FUN_WIDGET_EDITOR_H_
+#ifndef _HEADER_GUARD_SHADER_FUN_WIDGET_EDITOR_H_
+#define _HEADER_GUARD_SHADER_FUN_WIDGET_EDITOR_H_
 
 #include "blaze.h"
 
@@ -19,5 +19,5 @@ bool sf_widget_editor_control_key_func(blz_widget_t* widget, const ALLEGRO_EVENT
 bool sf_widget_editor_key_func(blz_widget_t* widget, const ALLEGRO_EVENT* event, void* data);
 bool sf_widget_editor_mouse_func(blz_widget_t* widget, const ALLEGRO_EVENT* event, void* data);
 
-#endif // !_GUARD_SHADER_FUN_WIDGET_EDITOR_H_
+#endif // !_HEADER_GUARD_SHADER_FUN_WIDGET_EDITOR_H_
 

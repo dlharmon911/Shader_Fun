@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_SHAPES_H
-#define _GUARD_BLAZE_SHAPES_H
+#ifndef _HEADER_GUARD_BLAZE_SHAPES_H
+#define _HEADER_GUARD_BLAZE_SHAPES_H
 
 #include "blaze/blz_common.h"
 
@@ -91,4 +91,4 @@ struct blz_box_tag_t
 	struct blz_vec2f_tag_t m_bottom_right;
 };
 
-#endif // !_GUARD_BLAZE_SHAPES_H
+#endif // !_HEADER_GUARD_BLAZE_SHAPES_H

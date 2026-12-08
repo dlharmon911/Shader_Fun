@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_INPUT_H
-#define _GUARD_BLAZE_INPUT_H
+#ifndef _HEADER_GUARD_BLAZE_INPUT_H
+#define _HEADER_GUARD_BLAZE_INPUT_H
 
 #include "blaze/blz_common.h"
 #include "blaze/blz_shapes.h"
@@ -56,4 +56,4 @@ bool blz_input_was_mouse_button_pressed(const blz_input_t* input, int32_t button
 bool blz_input_is_mouse_button_released(const blz_input_t* input, int32_t button);
 bool blz_input_was_mouse_button_released(const blz_input_t* input, int32_t button);
 
-#endif // !_GUARD_BLAZE_INPUT_H
+#endif // !_HEADER_GUARD_BLAZE_INPUT_H

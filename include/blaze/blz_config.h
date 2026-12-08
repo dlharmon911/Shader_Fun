@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_CONFIG_H_
-#define _GUARD_BLAZE_CONFIG_H_
+#ifndef _HEADER_GUARD_BLAZE_CONFIG_H_
+#define _HEADER_GUARD_BLAZE_CONFIG_H_
 
 #include "blaze/blz_common.h"
 #include "blaze/blz_string.h"
@@ -31,5 +31,5 @@ void blz_config_set_value_as_uint64(ALLEGRO_CONFIG* config, const char* section,
 void blz_config_set_value_as_float(ALLEGRO_CONFIG* config, const char* section, const char* key, float value);
 void blz_config_set_value_as_double(ALLEGRO_CONFIG* config, const char* section, const char* key, double value);
 
-#endif // !_GUARD_BLAZE_CONFIG_H_
+#endif // !_HEADER_GUARD_BLAZE_CONFIG_H_
 

@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_STRING_H_
-#define _GUARD_BLAZE_STRING_H_
+#ifndef _HEADER_GUARD_BLAZE_STRING_H_
+#define _HEADER_GUARD_BLAZE_STRING_H_
 
 #include "blaze/blz_common.h"
 #include "blaze/blz_stringview.h"
@@ -65,5 +65,5 @@ void blz_string_set_as_double(char* string, size_t size, double value);
 void blz_string_set_as_string(char* string, size_t size, blz_stringview_t value);
 void blz_string_set_as_type(char* string, size_t size, int32_t type, const void* value);
 
-#endif // !_GUARD_BLAZE_STRING_H_
+#endif // !_HEADER_GUARD_BLAZE_STRING_H_
 

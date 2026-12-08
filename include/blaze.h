@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_H_
-#define _GUARD_BLAZE_H_
+#ifndef _HEADER_GUARD_BLAZE_H_
+#define _HEADER_GUARD_BLAZE_H_
 
 #include <allegro5/allegro.h>
 #include <allegro5/allegro_primitives.h>
@@ -31,5 +31,5 @@
 #include "blaze/blz_dialog.h"
 #include "blaze/blz_text.h"
 
-#endif // !_GUARD_BLAZE_H_
+#endif // !_HEADER_GUARD_BLAZE_H_
 

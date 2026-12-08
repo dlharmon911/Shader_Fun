@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_DIALOG_H_
-#define _GUARD_BLAZE_DIALOG_H_
+#ifndef _HEADER_GUARD_BLAZE_DIALOG_H_
+#define _HEADER_GUARD_BLAZE_DIALOG_H_
 
 #include "blaze/blz_common.h"
 #include "blaze/blz_shapes.h"
@@ -28,5 +28,5 @@ void* blz_dialog_add_child(blz_dialog_t* dialog, size_t id, blz_widget_t* child,
 blz_widget_t* blz_dialog_get_child(blz_dialog_t* dialog, size_t id);
 const blz_widget_t* blz_dialog_get_child_const(const blz_dialog_t* dialog, size_t id);
 
-#endif // !_GUARD_BLAZE_DIALOG_H_
+#endif // !_HEADER_GUARD_BLAZE_DIALOG_H_
 

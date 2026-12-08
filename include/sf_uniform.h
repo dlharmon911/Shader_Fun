@@ -1,5 +1,5 @@
-#ifndef _GUARD_SHADER_FUN_UNIFORM_H_
-#define _GUARD_SHADER_FUN_UNIFORM_H_
+#ifndef _HEADER_GUARD_SHADER_FUN_UNIFORM_H_
+#define _HEADER_GUARD_SHADER_FUN_UNIFORM_H_
 
 #include "blaze.h"
 
@@ -80,5 +80,5 @@ void sf_uniform_set_float_vec(sf_uniform_t* uniform, const float* value, size_t 
 void sf_uniform_set_matrix(sf_uniform_t* uniform, ALLEGRO_TRANSFORM transform);
 void sf_uniform_set_sampler2d(sf_uniform_t* uniform, ALLEGRO_BITMAP* texture, int32_t unit);
 
-#endif // !_GUARD_SHADER_FUN_UNIFORM_H_
+#endif // !_HEADER_GUARD_SHADER_FUN_UNIFORM_H_
 

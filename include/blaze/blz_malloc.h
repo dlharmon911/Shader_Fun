@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_MALLOC_H_
-#define _GUARD_BLAZE_MALLOC_H_
+#ifndef _HEADER_GUARD_BLAZE_MALLOC_H_
+#define _HEADER_GUARD_BLAZE_MALLOC_H_
 
 #include "blaze/blz_common.h"
 
@@ -12,5 +12,5 @@ void* blz_malloc_new_initialized(size_t size, blz_malloc_init_t init, blz_malloc
 void blz_malloc_delete(void* ptr);
 size_t blz_malloc_size(void* ptr);
 
-#endif // !_GUARD_BLAZE_MALLOC_H_
+#endif // !_HEADER_GUARD_BLAZE_MALLOC_H_
 

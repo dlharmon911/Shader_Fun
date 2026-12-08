@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_DYNAMIC_ARRAY_H_
-#define _GUARD_BLAZE_DYNAMIC_ARRAY_H_
+#ifndef _HEADER_GUARD_BLAZE_DYNAMIC_ARRAY_H_
+#define _HEADER_GUARD_BLAZE_DYNAMIC_ARRAY_H_
 
 #include "blaze/blz_common.h"
 
@@ -13,5 +13,5 @@ bool blz_darray_pushback(void** array, const void* element, size_t element_size)
 bool blz_darray_popback(void* array);
 void blz_darray_for_each(const void* array, void (*callback)(const void* element, size_t index, void* user_data), void* user_data);
 
-#endif // !_GUARD_BLAZE_DYNAMIC_ARRAY_H_
+#endif // !_HEADER_GUARD_BLAZE_DYNAMIC_ARRAY_H_
 

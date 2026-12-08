@@ -1,5 +1,5 @@
-#ifndef _GUARD_BLAZE_COLOR_H
-#define _GUARD_BLAZE_COLOR_H
+#ifndef _HEADER_GUARD_BLAZE_COLOR_H
+#define _HEADER_GUARD_BLAZE_COLOR_H
 
 #include "blaze/blz_common.h"
 #include "blaze/blz_stringview.h"
@@ -165,4 +165,4 @@ blz_stringview_t blz_color_get_name(size_t index);
 uint32_t blz_color_get_rgba(size_t index);
 void blz_color_get_gradient(uint32_t base_color, uint32_t layers[4]);
 
-#endif // !_GUARD_BLAZE_COLOR_H
+#endif // !_HEADER_GUARD_BLAZE_COLOR_H
